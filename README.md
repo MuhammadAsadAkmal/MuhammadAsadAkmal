@@ -1,6 +1,6 @@
 <!--
   GitHub Profile README — MuhammadAsadAkmal
-  Team Lead · Full-Stack Engineer · SaaS · AI · System Architecture
+  Full-Stack Engineer · SaaS · AI · System Architecture
   Visual assets live in /assets (hand-built SVGs, no external services).
 -->
 
@@ -10,7 +10,7 @@
     <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadAsadAkmal/MuhammadAsadAkmal/main/assets/header-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadAsadAkmal/MuhammadAsadAkmal/main/assets/header.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadAsadAkmal/MuhammadAsadAkmal/main/assets/header-light.svg" />
-    <img src="./assets/header.svg" width="100%" alt="Muhammad Asad Akmal — Team Lead and Full-Stack Engineer building production SaaS, AI-powered applications and complex web systems" />
+    <img src="./assets/header.svg" width="100%" alt="Muhammad Asad Akmal — Full-Stack Engineer leading a team of 5, building production SaaS, AI-powered applications and complex web systems" />
   </picture>
 </a>
 
@@ -26,12 +26,12 @@
 
 ## `~/about`
 
-I'm a **Team Lead and Full-Stack Engineer** focused on building and scaling **production SaaS platforms, AI-powered applications, and complex web systems**. I work across hands-on engineering, system architecture, technical decision-making, and team leadership: requirements, architecture, implementation, code review, deployment, and production.
+I'm a **Full-Stack Engineer who leads a team of 5 developers**, focused on building and scaling **production SaaS platforms, AI-powered applications, and complex web systems**. I work across hands-on engineering, system architecture, technical decision-making, and team leadership: requirements, architecture, implementation, code review, deployment, and production.
 
 ```ts
 // profile.ts
 const asad = {
-  role:         ["Team Lead", "Full-Stack Engineer"],
+  role:         ["Full-Stack Engineer", "Tech lead (team of 5)"],
   builds:       ["Production SaaS", "Multi-tenant platforms", "AI-powered applications"],
   stack:        ["Next.js", "NestJS", "TypeScript", "React", "PostgreSQL", "GraphQL", "REST"],
   ai:           ["Generative AI", "RAG", "AI agents", "LLM apps", "Embeddings", "Agentic workflows"],

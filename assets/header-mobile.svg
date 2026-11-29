@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-label="Muhammad Asad Akmal — Team Lead and Full-Stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-label="Muhammad Asad Akmal — Full-Stack Engineer · leading a team of 5">
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#7AA2F7"/>
@@ -31,7 +31,7 @@
 
   <!-- identity -->
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
-    <text x="36" y="62" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#7AA2F7" letter-spacing="1.5">// TEAM LEAD · FULL-STACK ENGINEER</text>
+    <text x="36" y="62" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#7AA2F7" letter-spacing="1.5">// FULL-STACK ENGINEER · TECH LEAD</text>
     <text x="34" y="124" font-size="50" font-weight="700" fill="url(#name)">Muhammad Asad</text>
     <text x="34" y="182" font-size="50" font-weight="700" fill="url(#name)">Akmal<tspan fill="#7AA2F7">.</tspan></text>
     <text x="36" y="226" font-size="21" fill="#A9B1D6">Building and scaling production SaaS,</text>
@@ -61,7 +61,7 @@
 
     <g font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="18">
       <g clip-path="url(#c1)"><text x="56" y="404"><tspan fill="#9ECE6A">❯</tspan><tspan fill="#C0CAF5"> whoami</tspan></text></g>
-      <g clip-path="url(#c2)"><text x="56" y="434" fill="#A9B1D6">team lead · full-stack · architect</text></g>
+      <g clip-path="url(#c2)"><text x="56" y="434" fill="#A9B1D6">full-stack · tech lead · architect</text></g>
       <g clip-path="url(#c3)"><text x="56" y="472"><tspan fill="#9ECE6A">❯</tspan><tspan fill="#C0CAF5"> cat stack.txt</tspan></text></g>
       <g clip-path="url(#c4)"><text x="56" y="502" fill="#7DCFFF">next.js · nestjs · typescript · ai</text></g>
       <g clip-path="url(#c5)"><text x="56" y="540"><tspan fill="#9ECE6A">❯</tspan><tspan fill="#C0CAF5"> deploy --env=production</tspan></text></g>
@@ -72,13 +72,13 @@
   <!-- stats 2x2 -->
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
     <rect x="36" y="614" width="256" height="58" rx="10" fill="#1F2335" stroke="#7AA2F7" stroke-opacity="0.35"/>
-    <text x="54" y="652" font-size="28" font-weight="700" fill="#7AA2F7">5+</text>
+    <text x="54" y="652" font-size="28" font-weight="700" fill="#7AA2F7">4+</text>
     <text x="96" y="649" font-size="16" fill="#A9B1D6">years in production</text>
     <rect x="308" y="614" width="256" height="58" rx="10" fill="#1F2335" stroke="#BB9AF7" stroke-opacity="0.35"/>
     <text x="326" y="652" font-size="28" font-weight="700" fill="#BB9AF7">10k+</text>
     <text x="400" y="649" font-size="16" fill="#A9B1D6">active users served</text>
     <rect x="36" y="684" width="256" height="58" rx="10" fill="#1F2335" stroke="#7DCFFF" stroke-opacity="0.35"/>
-    <text x="54" y="722" font-size="28" font-weight="700" fill="#7DCFFF">6</text>
+    <text x="54" y="722" font-size="28" font-weight="700" fill="#7DCFFF">5</text>
     <text x="78" y="719" font-size="16" fill="#A9B1D6">engineers led</text>
     <rect x="308" y="684" width="256" height="58" rx="10" fill="#1F2335" stroke="#9ECE6A" stroke-opacity="0.35"/>
     <text x="326" y="722" font-size="28" font-weight="700" fill="#9ECE6A">5</text>

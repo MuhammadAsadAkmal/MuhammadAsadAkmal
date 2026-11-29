@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Muhammad Asad Akmal — Team Lead and Full-Stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Muhammad Asad Akmal — Full-Stack Engineer · leading a team of 5">
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2E5CD8"/>
@@ -31,7 +31,7 @@
 
   <!-- left: identity -->
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
-    <text x="48" y="78" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#2E5CD8" letter-spacing="1.5">// TEAM LEAD · FULL-STACK ENGINEER</text>
+    <text x="48" y="78" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#2E5CD8" letter-spacing="1.5">// FULL-STACK ENGINEER · TECH LEAD</text>
     <text x="46" y="132" font-size="44" font-weight="700" fill="url(#name)">Muhammad Asad</text>
     <text x="46" y="182" font-size="44" font-weight="700" fill="url(#name)">Akmal<tspan fill="#2E5CD8">.</tspan></text>
     <text x="48" y="220" font-size="16" fill="#3B4261">Building and scaling production SaaS,</text>
@@ -62,7 +62,7 @@
       <text x="590" y="98" fill="#565F89"># asadakmal.com</text>
 
       <g clip-path="url(#c1)"><text x="600" y="136"><tspan fill="#9ECE6A">❯</tspan><tspan fill="#C0CAF5"> whoami</tspan></text></g>
-      <g clip-path="url(#c2)"><text x="600" y="164" fill="#A9B1D6">team lead · full-stack · architect</text></g>
+      <g clip-path="url(#c2)"><text x="600" y="164" fill="#A9B1D6">full-stack · tech lead · architect</text></g>
 
       <g clip-path="url(#c3)"><text x="600" y="200"><tspan fill="#9ECE6A">❯</tspan><tspan fill="#C0CAF5"> cat stack.txt</tspan></text></g>
       <g clip-path="url(#c4)"><text x="600" y="228" fill="#7DCFFF">next.js · nestjs · typescript · ai</text></g>
@@ -74,13 +74,13 @@
   <!-- stats -->
   <path d="M40 322H960" stroke="#C9CFE2" stroke-dasharray="3 5"/>
   <rect x="40" y="338" width="218" height="58" rx="10" fill="#F6F8FD" stroke="#2E5CD8" stroke-opacity="0.35"/>
-  <text x="58" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2E5CD8">5+</text>
+  <text x="58" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2E5CD8">4+</text>
   <text x="103" y="373" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3B4261">years in production</text>
   <rect x="274" y="338" width="218" height="58" rx="10" fill="#F6F8FD" stroke="#7847BD" stroke-opacity="0.35"/>
   <text x="292" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#7847BD">10k+</text>
   <text x="362" y="373" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3B4261">active users served</text>
   <rect x="508" y="338" width="218" height="58" rx="10" fill="#F6F8FD" stroke="#0B7FA8" stroke-opacity="0.35"/>
-  <text x="526" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0B7FA8">6</text>
+  <text x="526" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0B7FA8">5</text>
   <text x="553" y="373" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3B4261">engineers led</text>
   <rect x="742" y="338" width="218" height="58" rx="10" fill="#F6F8FD" stroke="#3D7A1A" stroke-opacity="0.35"/>
   <text x="760" y="376" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#3D7A1A">5</text>
