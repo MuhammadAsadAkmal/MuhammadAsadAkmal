@@ -28,6 +28,8 @@
 
 I'm a **Full-Stack Engineer who leads a team of 5 developers**, focused on building and scaling **production SaaS platforms, AI-powered applications, and complex web systems**. I work across hands-on engineering, system architecture, technical decision-making, and team leadership: requirements, architecture, implementation, code review, deployment, and production.
 
+Founder and sole engineer of **[Toinch](https://toinch.com)**, cabinet design software for dealers.
+
 ```ts
 // profile.ts
 const asad = {
@@ -36,7 +38,7 @@ const asad = {
   stack:        ["Next.js", "NestJS", "TypeScript", "React", "PostgreSQL", "GraphQL", "REST"],
   ai:           ["Generative AI", "RAG", "AI agents", "LLM apps", "Embeddings", "Agentic workflows"],
   ships_to:     ["AWS", "Docker", "Nginx", "GitHub Actions"],
-  shipping_now: ["SiftSight", "Terravive", "Kynos"],
+  shipping_now: ["Toinch", "SiftSight", "Terravive", "Kynos"],
   cares_about:  ["maintainable", "secure", "scalable", "observable", "operable"],
 } as const;
 ```
